@@ -80,4 +80,6 @@ so the work stays open, and nobody can take it private and call it their own.
 
 ## Acknowledgments
 
+Alhamdulillah — all praise belongs to Allah, by whose grace this project exists.
+
 Built with MUSE AI — from the code and documentation in this repository to the LinkedIn post announcing it.
