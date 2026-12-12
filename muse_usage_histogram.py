@@ -39,7 +39,7 @@ Needs: matplotlib, numpy  (pip install -r requirements.txt)
 
 Privacy: your data never leaves your machine. This script only reads
 the CSV you point it at and writes a PNG next to it. The sample file in
-data/ is synthetic example data -- replace it with your own CSV.
+data/ is my real daily usage -- replace it with your own CSV.
 """
 
 import argparse
